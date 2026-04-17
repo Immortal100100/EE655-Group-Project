@@ -1,0 +1,8 @@
+# ICDAR 2015 Dataset Configuration for YOLOv8
+path: ./data/icdar2015
+train: images/train
+val: images/val
+test: images/test
+
+nc: 1
+names: ['text']

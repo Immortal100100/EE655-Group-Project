@@ -1,0 +1,6 @@
+mAP@0.50: 0.7408
+mAP@0.50:0.95: 0.4221
+Precision: 0.7150
+Recall: 0.7506
+Latency (ms): 17.60
+FPS: 56.8
